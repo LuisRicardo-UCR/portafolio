@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Luis Ricardo</title>
+    <!-- Agregando la direccion del css -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                LuisRicardo
+            </div>
+            <ul class="menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre Mí</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- SECCIÓN HERO / BANNER -->
+        <section id="inicio" class="hero">
+            <div class="hero-overlay">
+                <div class="hero-content">
+                    <img
+                        src="img/perfil.jpg"
+                        alt="Fotografía de perfil"
+                        class="foto-perfil"
+                    >
+
+                    <p class="saludo">
+                        Bienvenido a mi portafolio
+                    </p>
+
+                    <h1>
+                        Hola, soy Luis Ricardo
+                    </h1>
+
+                    <h2>
+                        Estudiante de Informática Empresarial & Desarrollador
+                    </h2>
+
+                    <p class="descripcion-hero">
+                        Desarrollo soluciones web y aplicaciones utilizando
+                        diferentes tecnologías orientadas a resolver
+                        necesidades reales.
+                    </p>
+
+                    <div class="hero-botones">
+                        <a href="#proyectos" class="btn">
+                            Ver proyectos
+                        </a>
+                        <a href="#contacto" class="btn btn-secundario">
+                            Contactarme
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN SOBRE MÍ -->
+        <section id="sobre-mi" class="section section-gray">
+            <div class="contenedor">
+                <h2 class="titulo-seccion">Sobre Mí</h2>
+                <p class="subtitulo-seccion">Conoce un poco más acerca de mi trayectoria y aptitudes.</p>
+
+                <div class="sobre-mi-container">
+                    <div class="sobre-mi-texto">
+                        <h3>Apasionado por la tecnología y el desarrollo</h3>
+                        <p>
+                            Me enfoco en el desarrollo de software full-stack, creación de sistemas web responsive y optimización de bases de datos. Me apasiona resolver problemas complejos mediante soluciones tecnológicas limpias y eficientes.
+                        </p>
+                        <p>
+                            Constantemente exploro nuevas herramientas y buenas prácticas de arquitectura para mantenerme al día en el sector del software.
+                        </p>
+                    </div>
+
+                    <div class="datos-personales">
+                        <div class="dato">
+                            <strong>Nombre:</strong>
+                            <span>Luis Ricardo Chavarría Granados</span>
+                        </div>
+                        <div class="dato">
+                            <strong>Especialidad:</strong>
+                            <span>Desarrollo Web & Software</span>
+                        </div>
+                        <div class="dato">
+                            <strong>Ubicación:</strong>
+                            <span>Guápiles, Limón, Costa Rica</span>
+                        </div>
+                        <div class="dato">
+                            <strong>Disponibilidad:</strong>
+                            <span>Proyectos y Colaboraciones</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Habilidades -->
+                <div class="habilidades-container">
+                    <h3>Habilidades Técnicas</h3>
+                    <div class="habilidades">
+                        <span>HTML5 & CSS3</span>
+                        <span>JavaScript</span>
+                        <span>React</span>
+                        <span>Java / Spring Boot</span>
+                        <span>PHP</span>
+                        <span>SQL Server / MySQL</span>
+                        <span>Git & GitHub</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN PROYECTOS -->
+        <section id="proyectos" class="section">
+            <div class="contenedor">
+                <h2 class="titulo-seccion">Proyectos</h2>
+                <p class="subtitulo-seccion">Algunos de los trabajos y aplicaciones desarrolladas recientemente.</p>
+
+                <div class="proyectos-container">
+                    <!-- Proyecto 1 -->
+                    <article class="proyecto">
+                        <div class="proyecto-imagen">
+                            <img src="img/proyecto1.jpg" alt="Proyecto Sistema de Gestión">
+                        </div>
+                        <div class="proyecto-contenido">
+                            <span class="proyecto-categoria">Desarrollo Web</span>
+                            <h3>Sistema GestHogar</h3>
+                            <p>Plataforma integral para la gestión de alquileres, contratos y módulos de administración.</p>
+                            <div class="proyecto-tecnologias">
+                                <span>Java</span>
+                                <span>Spring Boot</span>
+                                <span>React</span>
+                                <span>MySQL</span>
+                            </div>
+                            <button type="button" onclick="verProyecto('Sistema GestHogar')">Ver Detalle</button>
+                        </div>
+                    </article>
+
+                    <!-- Proyecto 2 -->
+                    <article class="proyecto">
+                        <div class="proyecto-imagen">
+                            <img src="img/proyecto2.jpg" alt="Proyecto Sistema Bibliotecario">
+                        </div>
+                        <div class="proyecto-contenido">
+                            <span class="proyecto-categoria">Full Stack</span>
+                            <h3>Sistema Bibliotecario</h3>
+                            <p>Aplicación multi-módulo para gestión de préstamos, catálogo de libros y reservas en línea.</p>
+                            <div class="proyecto-tecnologias">
+                                <span>PHP</span>
+                                <span>Spring Boot</span>
+                                <span>CSS3</span>
+                                <span>MySQL</span>
+                            </div>
+                            <button type="button" onclick="verProyecto('Sistema Bibliotecario')">Ver Detalle</button>
+                        </div>
+                    </article>
+
+                    <!-- Proyecto 3 -->
+                    <article class="proyecto">
+                        <div class="proyecto-imagen">
+                            <img src="img/proyecto3.jpg" alt="Proyecto API & Frontend Integration">
+                        </div>
+                        <div class="proyecto-contenido">
+                            <span class="proyecto-categoria">Arquitectura Web</span>
+                            <h3>Portal de Servicios</h3>
+                            <p>Plataforma web rápida y moderna optimizada para consumo de APIs REST eficientes.</p>
+                            <div class="proyecto-tecnologias">
+                                <span>Next.js</span>
+                                <span>FastAPI</span>
+                                <span>Tailwind</span>
+                            </div>
+                            <button type="button" onclick="verProyecto('Portal de Servicios')">Ver Detalle</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN CONTACTO -->
+        <section id="contacto" class="section section-gray">
+            <div class="contenedor">
+                <h2 class="titulo-seccion">Contacto</h2>
+                <p class="subtitulo-seccion">¿Tienes alguna consulta o proyecto en mente? ¡Escríbeme!</p>
+
+                <div class="contacto-container">
+                    <div class="contacto-info">
+                        <h3>Información de contacto</h3>
+                        <p>Estoy disponible para proyectos freelance, consultas o colaboraciones académicas y profesionales.</p>
+
+                        <div class="contacto-dato">
+                            <strong>Correo Electrónico:</strong>
+                            <span>Luis.chavarria@ucr.ac.cr</span>
+                        </div>
+                        <div class="contacto-dato">
+                            <strong>Ubicación:</strong>
+                            <span>Guápiles, Limón, Costa Rica</span>
+                        </div>
+                    </div>
+
+                    <form id="formContacto">
+                        <div class="form-group">
+                            <label for="nombre">Nombre Completo</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Correo Electrónico</label>
+                            <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <p>Derechos reservados &copy; <span id="anio"></span> - Luis Ricardo Chavarría</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
